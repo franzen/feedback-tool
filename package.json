@@ -62,7 +62,7 @@
     "html2canvas-pro": "^2.3.3"
   },
   "devDependencies": {
-    "@changesets/changelog-github": "^1.0.1",
+    "@changesets/changelog-github": "^2.0.0",
     "@changesets/cli": "^3.0.3",
     "@playwright/test": "^1.54.2",
     "jsdom": "^31.0.1",
